@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* New Blue Palette */
+    /* Light: #7cbcde, #a3c3da, #459acb | Dark: #223054, #4f698c */
+    /* Navy: #1e2949, #4c5c84, #4a5374, #54647c, #545b7a */
+
+    --background: 210 40% 98%;
+    --foreground: 222 42% 23%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 42% 23%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 42% 23%;
+
+    /* Primary: #459acb - mid blue */
+    --primary: 204 52% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: #a3c3da - soft blue */
+    --secondary: 205 31% 74%;
+    --secondary-foreground: 222 42% 23%;
+
+    /* Muted: light blue-gray */
+    --muted: 210 30% 94%;
+    --muted-foreground: 222 26% 50%;
+
+    /* Accent: #7cbcde - light sky blue */
+    --accent: 202 57% 67%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 88%;
+    --input: 210 30% 85%;
+    /* Ring: primary blue */
+    --ring: 204 52% 52%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 222 42% 15%;
+    --sidebar-foreground: 210 40% 92%;
+    --sidebar-primary: 204 52% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 30% 22%;
+    --sidebar-accent-foreground: 210 40% 92%;
+    --sidebar-border: 222 30% 25%;
+    --sidebar-ring: 204 52% 52%;
+
+    --rainbow-red: #223054;
+    --rainbow-orange: #4f698c;
+    --rainbow-yellow: #a3c3da;
+    --rainbow-green: #4a5374;
+    --rainbow-blue: #459acb;
+    --rainbow-violet: #7cbcde;
+  }
+
+  .dark {
+    /* Dark mode: deep navy blues from palette */
+    /* #1e2949 background, #4c5c84 card, #223054 nav */
+
+    --background: 222 42% 19%;
+    --foreground: 210 40% 94%;
+
+    --card: 225 32% 39%;
+    --card-foreground: 210 40% 94%;
+
+    --popover: 225 32% 35%;
+    --popover-foreground: 210 40% 94%;
+
+    /* Primary: #459acb */
+    --primary: 204 52% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: #4a5374 */
+    --secondary: 230 22% 38%;
+    --secondary-foreground: 210 40% 94%;
+
+    /* Muted: #54647c */
+    --muted: 219 22% 40%;
+    --muted-foreground: 210 30% 72%;
+
+    /* Accent: #7cbcde */
+    --accent: 202 57% 67%;
+    --accent-foreground: 222 42% 15%;
+
+    --destructive: 0 63% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Border: #4c5c84 */
+    --border: 225 27% 41%;
+    --input: 225 27% 38%;
+    /* Ring: #459acb */
+    --ring: 204 52% 52%;
+
+    --sidebar-background: 222 42% 12%;
+    --sidebar-foreground: 210 40% 92%;
+    --sidebar-primary: 204 52% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 30% 20%;
+    --sidebar-accent-foreground: 210 40% 92%;
+    --sidebar-border: 222 30% 22%;
+    --sidebar-ring: 204 52% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .rainbow-gradient {
+    background: linear-gradient(135deg, #223054, #4f698c, #459acb, #7cbcde);
+  }
+  .rainbow-text {
+    background: linear-gradient(135deg, #223054, #459acb, #7cbcde);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .rainbow-border {
+    border-image: linear-gradient(135deg, #223054, #459acb, #7cbcde) 1;
+  }
+}
